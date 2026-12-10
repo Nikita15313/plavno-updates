@@ -1,8 +1,8 @@
 {
-  "notes": "Региональный справочник адресов, поиск с опечатками, точка по координатам и справка по тарифам.",
-  "version": "2026.12.10.1",
-  "package": "delivery-2026.12.10.1.zip",
-  "sha256": "0cb5a3a776740bc7821d77fa3b44f77aefc51b502a87465f53c6acb918489464",
+  "product": "delivery-calculator",
   "schemaVersion": 1,
-  "product": "delivery-calculator"
+  "package": "delivery-2026.12.10.2.zip",
+  "notes": "Поиск улицы и населённого пункта в разном порядке, выбор литеры и постоянная навигация по тарифам.",
+  "sha256": "b1b568ef6773cec835ed467a38e3da57eeb0c234e17264348c37367f33f1728e",
+  "version": "2026.12.10.2"
 }
