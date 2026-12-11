@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.11.3",
-  "package": "delivery-2026.12.11.3.zip",
-  "sha256": "06ffff6a3e965e63b8477e3e37cb580e39aedb76dc38e6b6a5f6f0ab0774bf6f",
-  "notes": "Исправлены подсказки при первом вводе адреса и расширен охват поиска по Ленинградской области.",
-  "product": "delivery-calculator",
-  "schemaVersion": 1
+    "version":  "2026.12.11.4",
+    "sha256":  "326b09ca0dfd9098fef9b800463f67df1cc4f741b02a5b7de3f2682797479a28",
+    "product":  "delivery-calculator",
+    "package":  "delivery-2026.12.11.4.zip",
+    "schemaVersion":  1,
+    "notes":  "В подсказках видны совпадения в Петербурге и области. Вставленные координаты обрабатываются так же, как щелчок по карте."
 }
