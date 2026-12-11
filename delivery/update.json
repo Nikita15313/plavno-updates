@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.11.1",
-    "sha256":  "1f2529ade54bad28c0734ea814782c6a1a6c3113490f538695de222344ac0bb0",
-    "product":  "delivery-calculator",
-    "package":  "delivery-2026.12.11.1.zip",
-    "schemaVersion":  1,
-    "notes":  "Подсказки улиц во время ввода, исправление раскладки и обновлённый справочник тарифов."
+  "schemaVersion": 1,
+  "sha256": "40da5f6e86b72e301871e89c554e7e7493465f22df1138bc7d121e0b35b2c194",
+  "version": "2026.12.11.2",
+  "package": "delivery-2026.12.11.2.zip",
+  "notes": "Поиск зданий при вводе адреса, выбор маршрута из подсказок и адрес точки на карте.",
+  "product": "delivery-calculator"
 }
