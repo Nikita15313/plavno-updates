@@ -1,8 +1,8 @@
 {
-  "schemaVersion": 1,
-  "sha256": "40da5f6e86b72e301871e89c554e7e7493465f22df1138bc7d121e0b35b2c194",
-  "version": "2026.12.11.2",
-  "package": "delivery-2026.12.11.2.zip",
-  "notes": "Поиск зданий при вводе адреса, выбор маршрута из подсказок и адрес точки на карте.",
-  "product": "delivery-calculator"
+  "version": "2026.12.11.3",
+  "package": "delivery-2026.12.11.3.zip",
+  "sha256": "06ffff6a3e965e63b8477e3e37cb580e39aedb76dc38e6b6a5f6f0ab0774bf6f",
+  "notes": "Исправлены подсказки при первом вводе адреса и расширен охват поиска по Ленинградской области.",
+  "product": "delivery-calculator",
+  "schemaVersion": 1
 }
