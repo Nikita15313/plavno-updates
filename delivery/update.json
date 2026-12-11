@@ -1,8 +1,8 @@
 {
-  "product": "delivery-calculator",
-  "schemaVersion": 1,
-  "package": "delivery-2026.12.10.2.zip",
-  "notes": "Поиск улицы и населённого пункта в разном порядке, выбор литеры и постоянная навигация по тарифам.",
-  "sha256": "b1b568ef6773cec835ed467a38e3da57eeb0c234e17264348c37367f33f1728e",
-  "version": "2026.12.10.2"
+    "version":  "2026.12.11.1",
+    "sha256":  "1f2529ade54bad28c0734ea814782c6a1a6c3113490f538695de222344ac0bb0",
+    "product":  "delivery-calculator",
+    "package":  "delivery-2026.12.11.1.zip",
+    "schemaVersion":  1,
+    "notes":  "Подсказки улиц во время ввода, исправление раскладки и обновлённый справочник тарифов."
 }
